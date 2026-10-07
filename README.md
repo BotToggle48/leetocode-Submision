@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/BotToggle48/leetocode-Submision/tree/master/0011-container-with-most-water) |
 | [0075-sort-colors](https://github.com/BotToggle48/leetocode-Submision/tree/master/0075-sort-colors) |
 | [0283-move-zeroes](https://github.com/BotToggle48/leetocode-Submision/tree/master/0283-move-zeroes) |
+| [0303-range-sum-query-immutable](https://github.com/BotToggle48/leetocode-Submision/tree/master/0303-range-sum-query-immutable) |
 | [0560-subarray-sum-equals-k](https://github.com/BotToggle48/leetocode-Submision/tree/master/0560-subarray-sum-equals-k) |
 | [0977-squares-of-a-sorted-array](https://github.com/BotToggle48/leetocode-Submision/tree/master/0977-squares-of-a-sorted-array) |
 ## Two Pointers
@@ -42,5 +43,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [0303-range-sum-query-immutable](https://github.com/BotToggle48/leetocode-Submision/tree/master/0303-range-sum-query-immutable) |
 | [0560-subarray-sum-equals-k](https://github.com/BotToggle48/leetocode-Submision/tree/master/0560-subarray-sum-equals-k) |
+## Design
+|  |
+| ------- |
+| [0303-range-sum-query-immutable](https://github.com/BotToggle48/leetocode-Submision/tree/master/0303-range-sum-query-immutable) |
 <!---LeetCode Topics End-->
