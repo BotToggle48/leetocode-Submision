@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/BotToggle48/leetocode-Submision/tree/master/0075-sort-colors) |
+| [0242-valid-anagram](https://github.com/BotToggle48/leetocode-Submision/tree/master/0242-valid-anagram) |
 | [0977-squares-of-a-sorted-array](https://github.com/BotToggle48/leetocode-Submision/tree/master/0977-squares-of-a-sorted-array) |
 ## Quicksort
 |  |
@@ -43,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0242-valid-anagram](https://github.com/BotToggle48/leetocode-Submision/tree/master/0242-valid-anagram) |
 | [0525-contiguous-array](https://github.com/BotToggle48/leetocode-Submision/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/BotToggle48/leetocode-Submision/tree/master/0560-subarray-sum-equals-k) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/BotToggle48/leetocode-Submision/tree/master/0974-subarray-sums-divisible-by-k) |
@@ -64,4 +66,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0304-range-sum-query-2d-immutable](https://github.com/BotToggle48/leetocode-Submision/tree/master/0304-range-sum-query-2d-immutable) |
+## String
+|  |
+| ------- |
+| [0242-valid-anagram](https://github.com/BotToggle48/leetocode-Submision/tree/master/0242-valid-anagram) |
 <!---LeetCode Topics End-->
