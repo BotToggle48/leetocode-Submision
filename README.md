@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0304-range-sum-query-2d-immutable](https://github.com/BotToggle48/leetocode-Submision/tree/master/0304-range-sum-query-2d-immutable) |
 | [0525-contiguous-array](https://github.com/BotToggle48/leetocode-Submision/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/BotToggle48/leetocode-Submision/tree/master/0560-subarray-sum-equals-k) |
+| [0643-maximum-average-subarray-i](https://github.com/BotToggle48/leetocode-Submision/tree/master/0643-maximum-average-subarray-i) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/BotToggle48/leetocode-Submision/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0977-squares-of-a-sorted-array](https://github.com/BotToggle48/leetocode-Submision/tree/master/0977-squares-of-a-sorted-array) |
 ## Two Pointers
@@ -70,4 +71,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/BotToggle48/leetocode-Submision/tree/master/0242-valid-anagram) |
+## Sliding Window
+|  |
+| ------- |
+| [0643-maximum-average-subarray-i](https://github.com/BotToggle48/leetocode-Submision/tree/master/0643-maximum-average-subarray-i) |
 <!---LeetCode Topics End-->
