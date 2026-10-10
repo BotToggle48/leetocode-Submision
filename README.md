@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/BotToggle48/leetocode-Submision/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0242-valid-anagram](https://github.com/BotToggle48/leetocode-Submision/tree/master/0242-valid-anagram) |
 | [0525-contiguous-array](https://github.com/BotToggle48/leetocode-Submision/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/BotToggle48/leetocode-Submision/tree/master/0560-subarray-sum-equals-k) |
@@ -70,9 +71,11 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/BotToggle48/leetocode-Submision/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0242-valid-anagram](https://github.com/BotToggle48/leetocode-Submision/tree/master/0242-valid-anagram) |
 ## Sliding Window
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/BotToggle48/leetocode-Submision/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0643-maximum-average-subarray-i](https://github.com/BotToggle48/leetocode-Submision/tree/master/0643-maximum-average-subarray-i) |
 <!---LeetCode Topics End-->
