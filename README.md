@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/BotToggle48/leetocode-Submision/tree/master/0053-maximum-subarray) |
 | [0075-sort-colors](https://github.com/BotToggle48/leetocode-Submision/tree/master/0075-sort-colors) |
 | [0152-maximum-product-subarray](https://github.com/BotToggle48/leetocode-Submision/tree/master/0152-maximum-product-subarray) |
+| [0204-count-primes](https://github.com/BotToggle48/leetocode-Submision/tree/master/0204-count-primes) |
 | [0209-minimum-size-subarray-sum](https://github.com/BotToggle48/leetocode-Submision/tree/master/0209-minimum-size-subarray-sum) |
 | [0238-product-of-array-except-self](https://github.com/BotToggle48/leetocode-Submision/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/BotToggle48/leetocode-Submision/tree/master/0283-move-zeroes) |
@@ -110,4 +111,28 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/BotToggle48/leetocode-Submision/tree/master/0053-maximum-subarray) |
 | [0152-maximum-product-subarray](https://github.com/BotToggle48/leetocode-Submision/tree/master/0152-maximum-product-subarray) |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/BotToggle48/leetocode-Submision/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
+## Math
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/BotToggle48/leetocode-Submision/tree/master/0204-count-primes) |
+## Enumeration
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/BotToggle48/leetocode-Submision/tree/master/0204-count-primes) |
+## Number Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/BotToggle48/leetocode-Submision/tree/master/0204-count-primes) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/BotToggle48/leetocode-Submision/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/BotToggle48/leetocode-Submision/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/BotToggle48/leetocode-Submision/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
