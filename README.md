@@ -115,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0172-factorial-trailing-zeroes](https://github.com/BotToggle48/leetocode-Submision/tree/master/0172-factorial-trailing-zeroes) |
 | [0204-count-primes](https://github.com/BotToggle48/leetocode-Submision/tree/master/0204-count-primes) |
 | [1492-the-kth-factor-of-n](https://github.com/BotToggle48/leetocode-Submision/tree/master/1492-the-kth-factor-of-n) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/BotToggle48/leetocode-Submision/tree/master/1979-find-greatest-common-divisor-of-array) |
