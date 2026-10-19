@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0204-count-primes](https://github.com/BotToggle48/leetocode-Submision/tree/master/0204-count-primes) |
 | [0209-minimum-size-subarray-sum](https://github.com/BotToggle48/leetocode-Submision/tree/master/0209-minimum-size-subarray-sum) |
 | [0238-product-of-array-except-self](https://github.com/BotToggle48/leetocode-Submision/tree/master/0238-product-of-array-except-self) |
+| [0268-missing-number](https://github.com/BotToggle48/leetocode-Submision/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/BotToggle48/leetocode-Submision/tree/master/0283-move-zeroes) |
 | [0303-range-sum-query-immutable](https://github.com/BotToggle48/leetocode-Submision/tree/master/0303-range-sum-query-immutable) |
 | [0304-range-sum-query-2d-immutable](https://github.com/BotToggle48/leetocode-Submision/tree/master/0304-range-sum-query-2d-immutable) |
@@ -39,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0075-sort-colors](https://github.com/BotToggle48/leetocode-Submision/tree/master/0075-sort-colors) |
 | [0242-valid-anagram](https://github.com/BotToggle48/leetocode-Submision/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/BotToggle48/leetocode-Submision/tree/master/0268-missing-number) |
 | [0977-squares-of-a-sorted-array](https://github.com/BotToggle48/leetocode-Submision/tree/master/0977-squares-of-a-sorted-array) |
 ## Quicksort
 |  |
@@ -57,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/BotToggle48/leetocode-Submision/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0242-valid-anagram](https://github.com/BotToggle48/leetocode-Submision/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/BotToggle48/leetocode-Submision/tree/master/0268-missing-number) |
 | [0424-longest-repeating-character-replacement](https://github.com/BotToggle48/leetocode-Submision/tree/master/0424-longest-repeating-character-replacement) |
 | [0525-contiguous-array](https://github.com/BotToggle48/leetocode-Submision/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/BotToggle48/leetocode-Submision/tree/master/0560-subarray-sum-equals-k) |
@@ -103,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/BotToggle48/leetocode-Submision/tree/master/0209-minimum-size-subarray-sum) |
+| [0268-missing-number](https://github.com/BotToggle48/leetocode-Submision/tree/master/0268-missing-number) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -119,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0172-factorial-trailing-zeroes](https://github.com/BotToggle48/leetocode-Submision/tree/master/0172-factorial-trailing-zeroes) |
 | [0204-count-primes](https://github.com/BotToggle48/leetocode-Submision/tree/master/0204-count-primes) |
+| [0268-missing-number](https://github.com/BotToggle48/leetocode-Submision/tree/master/0268-missing-number) |
 | [1492-the-kth-factor-of-n](https://github.com/BotToggle48/leetocode-Submision/tree/master/1492-the-kth-factor-of-n) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/BotToggle48/leetocode-Submision/tree/master/1979-find-greatest-common-divisor-of-array) |
 ## Enumeration
@@ -160,4 +165,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0136-single-number](https://github.com/BotToggle48/leetocode-Submision/tree/master/0136-single-number) |
 | [0191-number-of-1-bits](https://github.com/BotToggle48/leetocode-Submision/tree/master/0191-number-of-1-bits) |
+| [0268-missing-number](https://github.com/BotToggle48/leetocode-Submision/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
