@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/BotToggle48/leetocode-Submision/tree/master/0011-container-with-most-water) |
 | [0053-maximum-subarray](https://github.com/BotToggle48/leetocode-Submision/tree/master/0053-maximum-subarray) |
 | [0075-sort-colors](https://github.com/BotToggle48/leetocode-Submision/tree/master/0075-sort-colors) |
+| [0136-single-number](https://github.com/BotToggle48/leetocode-Submision/tree/master/0136-single-number) |
 | [0152-maximum-product-subarray](https://github.com/BotToggle48/leetocode-Submision/tree/master/0152-maximum-product-subarray) |
 | [0204-count-primes](https://github.com/BotToggle48/leetocode-Submision/tree/master/0204-count-primes) |
 | [0209-minimum-size-subarray-sum](https://github.com/BotToggle48/leetocode-Submision/tree/master/0209-minimum-size-subarray-sum) |
@@ -153,4 +154,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1492-the-kth-factor-of-n](https://github.com/BotToggle48/leetocode-Submision/tree/master/1492-the-kth-factor-of-n) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0136-single-number](https://github.com/BotToggle48/leetocode-Submision/tree/master/0136-single-number) |
 <!---LeetCode Topics End-->
