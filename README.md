@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/BotToggle48/leetocode-Submision/tree/master/0011-container-with-most-water) |
 | [0053-maximum-subarray](https://github.com/BotToggle48/leetocode-Submision/tree/master/0053-maximum-subarray) |
+| [0054-spiral-matrix](https://github.com/BotToggle48/leetocode-Submision/tree/master/0054-spiral-matrix) |
 | [0075-sort-colors](https://github.com/BotToggle48/leetocode-Submision/tree/master/0075-sort-colors) |
 | [0136-single-number](https://github.com/BotToggle48/leetocode-Submision/tree/master/0136-single-number) |
 | [0152-maximum-product-subarray](https://github.com/BotToggle48/leetocode-Submision/tree/master/0152-maximum-product-subarray) |
@@ -83,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/BotToggle48/leetocode-Submision/tree/master/0054-spiral-matrix) |
 | [0304-range-sum-query-2d-immutable](https://github.com/BotToggle48/leetocode-Submision/tree/master/0304-range-sum-query-2d-immutable) |
 ## String
 |  |
@@ -166,4 +168,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/BotToggle48/leetocode-Submision/tree/master/0136-single-number) |
 | [0191-number-of-1-bits](https://github.com/BotToggle48/leetocode-Submision/tree/master/0191-number-of-1-bits) |
 | [0268-missing-number](https://github.com/BotToggle48/leetocode-Submision/tree/master/0268-missing-number) |
+## Simulation
+|  |
+| ------- |
+| [0054-spiral-matrix](https://github.com/BotToggle48/leetocode-Submision/tree/master/0054-spiral-matrix) |
 <!---LeetCode Topics End-->
