@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/BotToggle48/leetocode-Submision/tree/master/0011-container-with-most-water) |
+| [0048-rotate-image](https://github.com/BotToggle48/leetocode-Submision/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/BotToggle48/leetocode-Submision/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/BotToggle48/leetocode-Submision/tree/master/0054-spiral-matrix) |
 | [0075-sort-colors](https://github.com/BotToggle48/leetocode-Submision/tree/master/0075-sort-colors) |
@@ -84,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/BotToggle48/leetocode-Submision/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/BotToggle48/leetocode-Submision/tree/master/0054-spiral-matrix) |
 | [0304-range-sum-query-2d-immutable](https://github.com/BotToggle48/leetocode-Submision/tree/master/0304-range-sum-query-2d-immutable) |
 ## String
@@ -123,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/BotToggle48/leetocode-Submision/tree/master/0048-rotate-image) |
 | [0172-factorial-trailing-zeroes](https://github.com/BotToggle48/leetocode-Submision/tree/master/0172-factorial-trailing-zeroes) |
 | [0204-count-primes](https://github.com/BotToggle48/leetocode-Submision/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/BotToggle48/leetocode-Submision/tree/master/0268-missing-number) |
