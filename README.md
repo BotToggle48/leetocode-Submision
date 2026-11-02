@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/BotToggle48/leetocode-Submision/tree/master/0011-container-with-most-water) |
 | [0036-valid-sudoku](https://github.com/BotToggle48/leetocode-Submision/tree/master/0036-valid-sudoku) |
+| [0045-jump-game-ii](https://github.com/BotToggle48/leetocode-Submision/tree/master/0045-jump-game-ii) |
 | [0048-rotate-image](https://github.com/BotToggle48/leetocode-Submision/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/BotToggle48/leetocode-Submision/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/BotToggle48/leetocode-Submision/tree/master/0054-spiral-matrix) |
@@ -68,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/BotToggle48/leetocode-Submision/tree/master/0011-container-with-most-water) |
+| [0045-jump-game-ii](https://github.com/BotToggle48/leetocode-Submision/tree/master/0045-jump-game-ii) |
 | [0455-assign-cookies](https://github.com/BotToggle48/leetocode-Submision/tree/master/0455-assign-cookies) |
 | [0860-lemonade-change](https://github.com/BotToggle48/leetocode-Submision/tree/master/0860-lemonade-change) |
 ## Hash Table
@@ -138,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0045-jump-game-ii](https://github.com/BotToggle48/leetocode-Submision/tree/master/0045-jump-game-ii) |
 | [0053-maximum-subarray](https://github.com/BotToggle48/leetocode-Submision/tree/master/0053-maximum-subarray) |
 | [0152-maximum-product-subarray](https://github.com/BotToggle48/leetocode-Submision/tree/master/0152-maximum-product-subarray) |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/BotToggle48/leetocode-Submision/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
