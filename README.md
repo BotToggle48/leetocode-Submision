@@ -143,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0045-jump-game-ii](https://github.com/BotToggle48/leetocode-Submision/tree/master/0045-jump-game-ii) |
 | [0053-maximum-subarray](https://github.com/BotToggle48/leetocode-Submision/tree/master/0053-maximum-subarray) |
 | [0152-maximum-product-subarray](https://github.com/BotToggle48/leetocode-Submision/tree/master/0152-maximum-product-subarray) |
+| [0509-fibonacci-number](https://github.com/BotToggle48/leetocode-Submision/tree/master/0509-fibonacci-number) |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/BotToggle48/leetocode-Submision/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
 ## Math
 |  |
@@ -151,6 +152,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0172-factorial-trailing-zeroes](https://github.com/BotToggle48/leetocode-Submision/tree/master/0172-factorial-trailing-zeroes) |
 | [0204-count-primes](https://github.com/BotToggle48/leetocode-Submision/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/BotToggle48/leetocode-Submision/tree/master/0268-missing-number) |
+| [0509-fibonacci-number](https://github.com/BotToggle48/leetocode-Submision/tree/master/0509-fibonacci-number) |
 | [1492-the-kth-factor-of-n](https://github.com/BotToggle48/leetocode-Submision/tree/master/1492-the-kth-factor-of-n) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/BotToggle48/leetocode-Submision/tree/master/1979-find-greatest-common-divisor-of-array) |
 ## Enumeration
@@ -210,4 +212,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/BotToggle48/leetocode-Submision/tree/master/0496-next-greater-element-i) |
+## Recursion
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/BotToggle48/leetocode-Submision/tree/master/0509-fibonacci-number) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/BotToggle48/leetocode-Submision/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
