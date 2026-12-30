@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/BotToggle48/leetocode-Submision/tree/master/0011-container-with-most-water) |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/BotToggle48/leetocode-Submision/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/BotToggle48/leetocode-Submision/tree/master/0027-remove-element) |
 | [0036-valid-sudoku](https://github.com/BotToggle48/leetocode-Submision/tree/master/0036-valid-sudoku) |
 | [0039-combination-sum](https://github.com/BotToggle48/leetocode-Submision/tree/master/0039-combination-sum) |
@@ -44,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/BotToggle48/leetocode-Submision/tree/master/0011-container-with-most-water) |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/BotToggle48/leetocode-Submision/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/BotToggle48/leetocode-Submision/tree/master/0027-remove-element) |
 | [0075-sort-colors](https://github.com/BotToggle48/leetocode-Submision/tree/master/0075-sort-colors) |
 | [0151-reverse-words-in-a-string](https://github.com/BotToggle48/leetocode-Submision/tree/master/0151-reverse-words-in-a-string) |
