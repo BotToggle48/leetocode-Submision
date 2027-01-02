@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0303-range-sum-query-immutable](https://github.com/BotToggle48/leetocode-Submision/tree/master/0303-range-sum-query-immutable) |
 | [0304-range-sum-query-2d-immutable](https://github.com/BotToggle48/leetocode-Submision/tree/master/0304-range-sum-query-2d-immutable) |
 | [0455-assign-cookies](https://github.com/BotToggle48/leetocode-Submision/tree/master/0455-assign-cookies) |
+| [0485-max-consecutive-ones](https://github.com/BotToggle48/leetocode-Submision/tree/master/0485-max-consecutive-ones) |
 | [0496-next-greater-element-i](https://github.com/BotToggle48/leetocode-Submision/tree/master/0496-next-greater-element-i) |
 | [0525-contiguous-array](https://github.com/BotToggle48/leetocode-Submision/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/BotToggle48/leetocode-Submision/tree/master/0560-subarray-sum-equals-k) |
